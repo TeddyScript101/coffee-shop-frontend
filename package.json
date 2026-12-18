@@ -51,5 +51,13 @@
     "tailwind-merge": "^3.6.0",
     "zod": "^4.6.7",
     "zustand": "^5.0.13"
+  },
+  "overrides": {
+    "@storybook/react-vite": {
+      "vite": "$vite"
+    },
+    "@storybook/builder-vite": {
+      "vite": "$vite"
+    }
   }
 }
