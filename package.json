@@ -16,7 +16,7 @@
     "test:e2e:report": "playwright show-report"
   },
   "devDependencies": {
-    "@playwright/test": "^1.60.0",
+    "@playwright/test": "^1.66.1",
     "@storybook/addon-a11y": "^8.6.18",
     "@storybook/addon-essentials": "^8.6.14",
     "@storybook/addon-interactions": "^8.6.14",
@@ -39,7 +39,7 @@
     "@stripe/react-stripe-js": "^6.5.0",
     "@stripe/stripe-js": "^9.7.0",
     "@tanstack/react-query": "^5.100.13",
-    "axios": "^1.16.1",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.40.0",
@@ -47,9 +47,17 @@
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-hook-form": "^7.76.1",
-    "react-router-dom": "^7.15.1",
+    "react-router-dom": "^7.18.8",
     "tailwind-merge": "^3.6.0",
-    "zod": "^4.4.3",
+    "zod": "^4.6.7",
     "zustand": "^5.0.13"
+  },
+  "overrides": {
+    "@storybook/react-vite": {
+      "vite": "$vite"
+    },
+    "@storybook/builder-vite": {
+      "vite": "$vite"
+    }
   }
 }
